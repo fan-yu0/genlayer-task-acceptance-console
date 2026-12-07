@@ -18,7 +18,7 @@ A live GenLayer console for task acceptance, proportional awards, and evidence-b
 
 ## Description
 
-Task Acceptance Console is a complete GenLayer application for agent-work marketplaces. Buyers register a public task brief, worker, required acceptance criteria, reward, and due date. Workers submit public evidence; the console handles wallet connection, StudioNet switching, transaction finalization, execution-result checks, and fresh public reads. Anyone can run adjudication. Validators independently fetch the brief and evidence, extract a constrained criteria mask, and deterministic contract code returns ACCEPTED, PARTIAL, REJECTED, or REVIEW_REQUIRED. The award is proportional to required criteria proven, and award_amount() prices escrow from any submission. The submission date is bound to the trusted transaction date, so post-deadline work cannot be backdated. is_task_accepted() is a live release gate and returns false after the parent task is withdrawn. The console exposes the mask, missing criteria, consistency, reasoning, on-chain award, and publisher withdrawal. The repository is self-contained with contract source, 20 direct-mode tests, frontend tests, examples, and GitHub Pages deployment.
+Task Acceptance Console is a complete GenLayer app for agent-work marketplaces. Buyers register a public brief, worker, required criteria, reward, and due date. Workers submit public evidence; the console handles wallet connection, StudioNet switching, transaction finalization, execution checks, and fresh reads. Anyone can run adjudication. Validators fetch the brief and evidence, extract a constrained criteria mask, and deterministic code returns ACCEPTED, PARTIAL, REJECTED, or REVIEW_REQUIRED. Awards are proportional to required criteria proven; award_amount() prices escrow from any submission. The submission date is bound to the trusted transaction date, preventing backdating. is_task_accepted() is a live release gate and returns false after task withdrawal. The console shows the mask, missing criteria, consistency, reasoning, award, and publisher withdrawal. The repository includes the contract, 20 direct-mode tests, frontend tests, examples, and Pages deployment.
 
 ## Usage step 1
 
@@ -49,4 +49,8 @@ The live sample shows ACCEPTED, present_mask 15, missing_mask 0, award_bps 10000
 - Registration tx: `0xcf46580a2b6ebec753d74515be34fc1a6eacbc2b82ee0e1363bcb717e7f5c876`
 - Submission tx: `0x4033c8be3ff73be670696dc822bfa9c4ce1ce0b2d1eb314ca4742e56bf5231ce`
 - Assessment tx: `0x9e69e49ab64138b57f32c54f612a633d46a8e2de0599126ea67ee7ba17e0851d`
-- Portal Projects submission: pending final form submission.
+- Portal Projects submission succeeded on 2026-12-07 and is visible in
+  **My submissions** as **Task Acceptance Console**, category **Projects**,
+  status **Pending review**, submission ID
+  `ef197ac9-7a15-4d64-a572-1bd458fb72a5`, with one GitHub Repository evidence
+  link. Screenshot: `../artifacts/task_project_submitted.png`.

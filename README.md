@@ -32,6 +32,11 @@ The sample returns `ACCEPTED`, `present_mask = 15`, `missing_mask = 0`,
 `award_bps = 10000`, `award_amount = 2500000`, and
 `is_task_accepted = true`.
 
+Verified on 2026-12-07 against the GitHub Pages build: the page loads `sub-v2`
+without a wallet, shows the accepted verdict and all four required criteria,
+reports `award_amount = 2.500000`, and exposes
+`is_task_accepted = true`.
+
 ## Acceptance policy
 
 | Bit | Criterion |
