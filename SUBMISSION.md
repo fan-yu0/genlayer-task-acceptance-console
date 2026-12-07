@@ -1,0 +1,48 @@
+# Portal submission draft
+
+## Category
+
+Builder -> Projects
+
+## Contribution date
+
+2026-12-07
+
+## Title
+
+Task Acceptance Console
+
+## One-line summary
+
+A live GenLayer console for task acceptance, proportional awards, and evidence-backed release gates.
+
+## Description
+
+Task Acceptance Console is a complete GenLayer application for agent-work marketplaces. Buyers register a public task brief, worker, required acceptance criteria, reward, and due date. Workers submit public evidence; the console handles wallet connection, StudioNet switching, transaction finalization, execution-result checks, and fresh public reads. Anyone can run adjudication. Validators independently fetch the brief and evidence, extract a constrained criteria mask, and deterministic contract code returns ACCEPTED, PARTIAL, REJECTED, or REVIEW_REQUIRED. The award is proportional to required criteria proven, and award_amount() prices escrow from any submission. The submission date is bound to the trusted transaction date, so post-deadline work cannot be backdated. is_task_accepted() is a live release gate and returns false after the parent task is withdrawn. The console exposes the mask, missing criteria, consistency, reasoning, on-chain award, and publisher withdrawal. The repository is self-contained with contract source, 20 direct-mode tests, frontend tests, examples, and GitHub Pages deployment.
+
+## Usage step 1
+
+Open the live console and inspect the sample without connecting a wallet.
+
+## Expected verification result
+
+The live sample shows ACCEPTED, present_mask 15, missing_mask 0, award_bps 10000, and the correct on-chain award amount. is_task_accepted is true. A new task and submission can be registered and assessed on gasless StudioNet.
+
+## Links
+
+- Website: https://fan-yu0.github.io/genlayer-task-acceptance-console/
+- Repository: https://github.com/Fan-Yu0/genlayer-task-acceptance-console
+- Contract: https://explorer-studio.genlayer.com/address/0x1b977d8A7035A4b021D0f8b1bC2c055C71f64219
+- Contract source: https://github.com/Fan-Yu0/genlayer-task-acceptance-console/blob/master/contracts/task_acceptance_adjudicator.py
+- Contract tests: https://github.com/Fan-Yu0/genlayer-task-acceptance-console/tree/master/tests/direct
+- Required evidence: https://github.com/Fan-Yu0/genlayer-task-acceptance-console
+
+## Submission status
+
+- Contract tests: `python -m pytest tests/direct -q` -> 20 passed.
+- `genvm-lint contracts/task_acceptance_adjudicator.py` -> passed.
+- `npm run check`: lint clean, 19 frontend tests passed, production build successful.
+- Live sample `task-v2` / `sub-v2` is being registered and assessed on the
+  deployed contract; exact transaction hashes and the verified award are
+  recorded in `evidence/live.json` after finalization.
+- Portal Projects submission: pending final form submission.
