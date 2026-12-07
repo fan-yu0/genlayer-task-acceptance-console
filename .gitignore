@@ -9,3 +9,5 @@ __pycache__/
 .venv/
 artifacts/
 *.pyc
+preview.log
+preview.err
