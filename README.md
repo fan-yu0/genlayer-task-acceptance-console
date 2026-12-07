@@ -18,6 +18,19 @@ the deadline and prices the award.
 - Contract source: [`contracts/task_acceptance_adjudicator.py`](./contracts/task_acceptance_adjudicator.py)
 - Direct-mode tests: [`tests/direct`](./tests/direct)
 - Live accepted sample: `task-v2` / `sub-v2`
+- Captured evidence: [`evidence/live.json`](./evidence/live.json)
+
+### Live sample transactions
+
+| Action | Transaction |
+| --- | --- |
+| Register `task-v2` | [`0xcf46580a2b6ebec753d74515be34fc1a6eacbc2b82ee0e1363bcb717e7f5c876`](https://explorer-studio.genlayer.com/tx/0xcf46580a2b6ebec753d74515be34fc1a6eacbc2b82ee0e1363bcb717e7f5c876) |
+| Submit `sub-v2` | [`0x4033c8be3ff73be670696dc822bfa9c4ce1ce0b2d1eb314ca4742e56bf5231ce`](https://explorer-studio.genlayer.com/tx/0x4033c8be3ff73be670696dc822bfa9c4ce1ce0b2d1eb314ca4742e56bf5231ce) |
+| Assess `sub-v2` | [`0x9e69e49ab64138b57f32c54f612a633d46a8e2de0599126ea67ee7ba17e0851d`](https://explorer-studio.genlayer.com/tx/0x9e69e49ab64138b57f32c54f612a633d46a8e2de0599126ea67ee7ba17e0851d) |
+
+The sample returns `ACCEPTED`, `present_mask = 15`, `missing_mask = 0`,
+`award_bps = 10000`, `award_amount = 2500000`, and
+`is_task_accepted = true`.
 
 ## Acceptance policy
 

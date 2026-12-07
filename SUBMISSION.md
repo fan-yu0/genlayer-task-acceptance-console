@@ -42,7 +42,11 @@ The live sample shows ACCEPTED, present_mask 15, missing_mask 0, award_bps 10000
 - Contract tests: `python -m pytest tests/direct -q` -> 20 passed.
 - `genvm-lint contracts/task_acceptance_adjudicator.py` -> passed.
 - `npm run check`: lint clean, 19 frontend tests passed, production build successful.
-- Live sample `task-v2` / `sub-v2` is being registered and assessed on the
-  deployed contract; exact transaction hashes and the verified award are
-  recorded in `evidence/live.json` after finalization.
+- Live sample `task-v2` / `sub-v2` finalized on 2026-12-07: `ACCEPTED`,
+  `present_mask = 15`, `missing_mask = 0`, `award_bps = 10000`,
+  `award_amount = 2500000`, consistency `consistent`, and
+  `is_task_accepted = true`. Hashes are recorded in `evidence/live.json`.
+- Registration tx: `0xcf46580a2b6ebec753d74515be34fc1a6eacbc2b82ee0e1363bcb717e7f5c876`
+- Submission tx: `0x4033c8be3ff73be670696dc822bfa9c4ce1ce0b2d1eb314ca4742e56bf5231ce`
+- Assessment tx: `0x9e69e49ab64138b57f32c54f612a633d46a8e2de0599126ea67ee7ba17e0851d`
 - Portal Projects submission: pending final form submission.

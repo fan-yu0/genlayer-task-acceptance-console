@@ -1,0 +1,56 @@
+{
+  "network": "GenLayer Studio",
+  "captured_at": "2026-12-07T13:40:00+08:00",
+  "source_version": "task-acceptance-v1",
+  "contract": "0x1b977d8A7035A4b021D0f8b1bC2c055C71f64219",
+  "deploy_tx": "0x4f3a1a387adf42f375b74841567c335584230d74ca350478d99770fa5935ac06",
+  "task": {
+    "task_id": "task-v2",
+    "title": "Task acceptance console",
+    "worker": "Acme Worker",
+    "brief_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-task-acceptance-console/master/examples/task-brief.md",
+    "required_mask": 15,
+    "required": [
+      "implementation",
+      "tests",
+      "docs",
+      "demo"
+    ],
+    "reward": 2500000,
+    "due_date": "2026-12-31",
+    "state": 1,
+    "state_name": "ASSESSED",
+    "round": 1,
+    "registration_tx": "0xcf46580a2b6ebec753d74515be34fc1a6eacbc2b82ee0e1363bcb717e7f5c876"
+  },
+  "submission": {
+    "submission_id": "sub-v2",
+    "evidence_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-task-acceptance-console/master/examples/submission.md",
+    "submitted_on": "2026-12-07",
+    "submission_tx": "0x4033c8be3ff73be670696dc822bfa9c4ce1ce0b2d1eb314ca4742e56bf5231ce",
+    "assessment_tx": "0x9e69e49ab64138b57f32c54f612a633d46a8e2de0599126ea67ee7ba17e0851d",
+    "state": 1,
+    "decision": 1,
+    "decision_name": "ACCEPTED",
+    "present_mask": 15,
+    "present": [
+      "implementation",
+      "tests",
+      "docs",
+      "demo"
+    ],
+    "missing_mask": 0,
+    "missing": [],
+    "award_bps": 10000,
+    "award_amount": 2500000,
+    "consistency": "consistent",
+    "reasoning": "all required acceptance criteria evidenced; The submission links a public source repository, a tests directory, a README for documentation, and a deployed console, supporting criteria 1, 2, 4, and 8 within the brief's scope. Integration with a deployed adjudicator is claimed but lacks a concrete integration link, external reference, or metric, so criterion 16 is not established.",
+    "is_task_accepted": true,
+    "round": 1
+  },
+  "checks": {
+    "trusted_submission_date": "2026-12-07",
+    "all_required_criteria_present": true,
+    "proportional_award_matches_reward": true
+  }
+}
